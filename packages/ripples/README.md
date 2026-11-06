@@ -2,7 +2,7 @@
 
 WebGL water ripples for images, video and CSS backgrounds. Move the pointer over the element and the picture ripples like water.
 
-A modern, dependency-free replacement for [jquery.ripples](https://github.com/sirxemic/jquery.ripples): no jQuery, works on `<img>` and `<video>`, falls back gracefully on devices without float textures, respects reduced-motion settings, and stops drawing when idle. About 10 KB gzipped including its runtime.
+A modern replacement for [jquery.ripples](https://github.com/sirxemic/jquery.ripples) with no third-party dependencies: no jQuery, works on `<img>` and `<video>`, falls back gracefully on devices without float textures, respects reduced-motion settings, and stops drawing when idle. About 10 KB gzipped including its runtime.
 
 ## Install
 

@@ -1,6 +1,6 @@
 # elementalfx
 
-Natural-element effects for the web: water, air, fire and earth. Each effect is a small, dependency-free package that works with plain HTML, any framework, or a `<script>` tag.
+Natural-element effects for the web: water, air, fire and earth. Each effect is a small package with no third-party dependencies that works with plain HTML, any framework, or a `<script>` tag.
 
 See them all live on the demo site: https://iyerav42.github.io/elementalfx/
 
