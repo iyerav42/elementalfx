@@ -86,12 +86,20 @@ Versioning uses [Changesets](https://github.com/changesets/changesets): add one 
 
 Publishing uses npm [trusted publishing](https://docs.npmjs.com/trusted-publishers), so no npm token lives in this repo. One-time setup:
 
-1. Create the `elementalfx` organization on npmjs.com.
-2. Publish the first versions from your machine: `npm login`, then `pnpm release`. npm needs a package to exist before it can trust a workflow for it.
-3. For each package on npmjs.com, open Settings → Trusted publishing and add this repository with workflow `release.yml`.
-4. In this GitHub repository, add the variable `NPM_PUBLISH` = `true` (Settings → Secrets and variables → Actions → Variables).
+1. Create the `elementalfx` organization on npmjs.com and turn on two-factor authentication for your account (Account → Two-Factor Authentication, mode "Authorization and writes"). npm refuses to publish from an account without it.
+2. Publish the first versions from your machine with npm 11.15 or later: `npm login`, then `pnpm release`. npm needs a package to exist before it can trust a workflow for it.
+3. Let this repository's release workflow publish every package:
 
-From then on, merging the "Version Packages" pull request publishes to npm with provenance.
+   ```sh
+   for p in core gl ripples weather fluid gravity dissolve react; do
+     npm trust github @elementalfx/$p --file release.yml --repo iyerav42/elementalfx --allow-publish --yes
+   done
+   ```
+
+   Keep `--allow-publish`: without it, npm only lets the workflow stage versions and rejects its `npm publish`. A trust link that hasn't published anything expires after 48 hours, so set it up right before a release that bumps every package.
+4. In this GitHub repository, add the variable `NPM_PUBLISH` = `true` (Settings → Secrets and variables → Actions → Variables). Under Settings → Actions → General, tick "Allow GitHub Actions to create and approve pull requests" so Changesets can open its release pull request.
+
+From then on, merging the "chore: version packages" pull request publishes to npm with provenance.
 
 If the `elementalfx` scope is taken, `node scripts/rename.mjs <new-scope> <NewGlobalName>` renames everything.
 
