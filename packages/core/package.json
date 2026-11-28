@@ -1,6 +1,6 @@
 {
   "name": "@elementalfx/core",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Shared runtime for elementalfx effects: one frame loop, visibility and reduced-motion handling, custom-element helper, noise and a shared wind field.",
   "license": "MIT",
   "type": "module",

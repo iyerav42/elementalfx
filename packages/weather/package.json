@@ -1,6 +1,6 @@
 {
   "name": "@elementalfx/weather",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Rain, snow, fog, lightning, falling leaves and embers for any page, all driven by one shared wind field. Snow settles on your elements.",
   "license": "MIT",
   "type": "module",
