@@ -1,4 +1,4 @@
-import type { DissolveEffect } from './options';
+import type { DissolveEffect } from './options.js';
 
 const SVG = 'http://www.w3.org/2000/svg';
 let defs: SVGDefsElement | null = null;

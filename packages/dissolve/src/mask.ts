@@ -1,5 +1,5 @@
 import { createRandom, noise3 } from '@elementalfx/core';
-import type { DissolveDirection } from './options';
+import type { DissolveDirection } from './options.js';
 
 /**
  * The order in which an element's pixels vanish: a value from 0 (first) to 1

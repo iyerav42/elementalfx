@@ -1,9 +1,9 @@
 import { createRandom, isBrowser, onFrame, prefersReducedMotion, resolveElement } from '@elementalfx/core';
-import { createFilter, type DissolveFilter } from './filter';
-import { createDrip, createMask, type Mask } from './mask';
-import { resolveOptions, type DissolveDirection, type DissolveOptions, type ResolvedDissolveOptions } from './options';
-import { emit, type Speck } from './particles';
-import { snapshot } from './snapshot';
+import { createFilter, type DissolveFilter } from './filter.js';
+import { createDrip, createMask, type Mask } from './mask.js';
+import { resolveOptions, type DissolveDirection, type DissolveOptions, type ResolvedDissolveOptions } from './options.js';
+import { emit, type Speck } from './particles.js';
+import { snapshot } from './snapshot.js';
 
 type Target = Element | string;
 type Styled = Element & ElementCSSInlineStyle;
