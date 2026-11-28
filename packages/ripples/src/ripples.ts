@@ -17,9 +17,9 @@ import {
   type Program,
   type TargetFormat,
 } from '@elementalfx/gl';
-import { DROP_FRAGMENT, MAX_DROPS, RENDER_FRAGMENT, UPDATE_FRAGMENT } from './shaders';
-import { StyleStash, backgroundRect, contentBox, firstBackgroundUrl, objectRect, type DrawRect } from './layout';
-import { resolveOptions, type ResolvedRipplesOptions, type RipplesOptions } from './options';
+import { DROP_FRAGMENT, MAX_DROPS, RENDER_FRAGMENT, UPDATE_FRAGMENT } from './shaders.js';
+import { StyleStash, backgroundRect, contentBox, firstBackgroundUrl, objectRect, type DrawRect } from './layout.js';
+import { resolveOptions, type ResolvedRipplesOptions, type RipplesOptions } from './options.js';
 
 /** A running ripple effect. Method names match jquery.ripples for easy migration. */
 export interface Ripples {

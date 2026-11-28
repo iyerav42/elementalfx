@@ -1,6 +1,6 @@
 import { defineEffectElement, type EffectElement } from '@elementalfx/core';
-import { createRipples, type Ripples } from './ripples';
-import type { RipplesOptions } from './options';
+import { createRipples, type Ripples } from './ripples.js';
+import type { RipplesOptions } from './options.js';
 
 /** `<fx-ripples>`: ripples on its background image or on the image/video inside it. */
 export type RipplesElement = EffectElement<Ripples>;

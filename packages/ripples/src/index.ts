@@ -1,4 +1,4 @@
-export { createRipples, isSupported, type Ripples } from './ripples';
+export { createRipples, isSupported, type Ripples } from './ripples.js';
 export {
   presets,
   resolveOptions,
@@ -6,4 +6,4 @@ export {
   type RipplesPreset,
   type RainOptions,
   type ResolvedRipplesOptions,
-} from './options';
+} from './options.js';
