@@ -1,5 +1,5 @@
 import { randomBetween } from '@elementalfx/core';
-import { Kind, type SpriteBatch } from './particles';
+import { Kind, type SpriteBatch } from './particles.js';
 
 interface Bolt {
   /** x1, y1, x2, y2, width per segment. */

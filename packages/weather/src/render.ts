@@ -1,6 +1,6 @@
 import { FULLSCREEN_VERTEX, createProgram, getWebGL2, type Program } from '@elementalfx/gl';
-import { Kind, SPRITE_STRIDE, type SpriteBatch } from './particles';
-import type { Surfaces } from './surfaces';
+import { Kind, SPRITE_STRIDE, type SpriteBatch } from './particles.js';
+import type { Surfaces } from './surfaces.js';
 
 export interface FogFrame {
   density: number;

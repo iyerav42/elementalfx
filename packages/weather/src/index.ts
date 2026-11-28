@@ -1,4 +1,4 @@
-export { createWeather, type Weather } from './weather';
+export { createWeather, type Weather } from './weather.js';
 export {
   presets,
   resolveOptions,
@@ -12,5 +12,5 @@ export {
   type LightningOptions,
   type DropTarget,
   type ResolvedWeatherOptions,
-} from './options';
+} from './options.js';
 export { WindField, type WindOptions } from '@elementalfx/core';

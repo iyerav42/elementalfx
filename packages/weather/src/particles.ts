@@ -1,5 +1,5 @@
 import { randomBetween, type WindField, type WindSample } from '@elementalfx/core';
-import { parseColor, type ParticleOptions, type RainOptions } from './options';
+import { parseColor, type ParticleOptions, type RainOptions } from './options.js';
 
 /** Sprite kinds understood by both renderers. */
 export const Kind = { Snow: 0, Rain: 1, Leaf: 2, Ember: 3, Splash: 4, Bolt: 5 } as const;

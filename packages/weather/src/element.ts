@@ -1,6 +1,6 @@
 import { defineEffectElement, type EffectElement } from '@elementalfx/core';
-import { createWeather, type Weather } from './weather';
-import type { WeatherOptions } from './options';
+import { createWeather, type Weather } from './weather.js';
+import type { WeatherOptions } from './options.js';
 
 /** `<fx-weather>`: weather over its own box, or over the whole page with the `page` attribute. */
 export type WeatherElement = EffectElement<Weather>;

@@ -1,5 +1,5 @@
 import { EffectRuntime, WindField, createRandom, isBrowser, pixelRatio, resolveElement } from '@elementalfx/core';
-import { Lightning } from './lightning';
+import { Lightning } from './lightning.js';
 import {
   ALL_EFFECTS,
   mergeOptions,
@@ -8,7 +8,7 @@ import {
   type ResolvedWeatherOptions,
   type WeatherEffect,
   type WeatherOptions,
-} from './options';
+} from './options.js';
 import {
   EmberSystem,
   LeafSystem,
@@ -18,9 +18,9 @@ import {
   SpriteBatch,
   type ParticleSystem,
   type SimContext,
-} from './particles';
-import { CanvasRenderer, GLRenderer, type FogFrame, type FrameData, type Renderer } from './render';
-import { Surfaces } from './surfaces';
+} from './particles.js';
+import { CanvasRenderer, GLRenderer, type FogFrame, type FrameData, type Renderer } from './render.js';
+import { Surfaces } from './surfaces.js';
 
 /** A running weather overlay. */
 export interface Weather {
