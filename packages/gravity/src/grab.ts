@@ -1,4 +1,4 @@
-import type { Body } from './body';
+import type { Body } from './body.js';
 
 /**
  * A soft spring pulling a point on a body toward a target, used for dragging

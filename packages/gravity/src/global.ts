@@ -1,4 +1,4 @@
 // Entry for the <script> build: registers <fx-gravity> and exposes the API
 // as window.ElementalFX.gravity.
-export * from './index';
-export { defineGravity } from './element';
+export * from './index.js';
+export { defineGravity } from './element.js';

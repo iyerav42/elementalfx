@@ -1,4 +1,4 @@
-import type { Body } from './body';
+import type { Body } from './body.js';
 
 /** A contact point between two bodies, with the normal pointing from A to B. */
 export interface Contact {

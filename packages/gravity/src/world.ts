@@ -6,9 +6,9 @@
  */
 
 
-import type { Body } from './body';
-import { collide, type Contact } from './collide';
-import { Grab } from './grab';
+import type { Body } from './body.js';
+import { collide, type Contact } from './collide.js';
+import { Grab } from './grab.js';
 
 class Arbiter {
   contacts: Contact[] = [];

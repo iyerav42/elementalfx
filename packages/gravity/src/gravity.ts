@@ -1,9 +1,9 @@
 import { EffectRuntime, isBrowser, prefersReducedMotion, resolveElement } from '@elementalfx/core';
-import { Body } from './body';
-import { resolveOptions, type GravityOptions, type ResolvedGravityOptions } from './options';
-import { pickElements, splitText, type SplitResult } from './pick';
-import type { Grab } from './grab';
-import { World } from './world';
+import { Body } from './body.js';
+import { resolveOptions, type GravityOptions, type ResolvedGravityOptions } from './options.js';
+import { pickElements, splitText, type SplitResult } from './pick.js';
+import type { Grab } from './grab.js';
+import { World } from './world.js';
 
 export type GravityState = 'idle' | 'falling' | 'restoring';
 

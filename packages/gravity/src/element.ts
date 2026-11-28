@@ -1,6 +1,6 @@
 import { defineEffectElement, type EffectElement } from '@elementalfx/core';
-import { createGravity, type Gravity } from './gravity';
-import type { GravityOptions } from './options';
+import { createGravity, type Gravity } from './gravity.js';
+import type { GravityOptions } from './options.js';
 
 /** `<fx-gravity>`: its contents fall on cue. Add `page` to drop the whole page instead. */
 export type GravityElement = EffectElement<Gravity>;

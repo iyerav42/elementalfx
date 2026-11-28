@@ -1,4 +1,4 @@
-import type { GravitySplit } from './options';
+import type { GravitySplit } from './options.js';
 
 // Never fall, and nothing inside them does.
 const SKIP = new Set([
