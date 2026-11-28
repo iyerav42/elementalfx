@@ -1,5 +1,5 @@
 import { createGravity, type Gravity as GravityEffect, type GravityOptions } from '@elementalfx/gravity';
-import { effectComponent, useElementalEffect, type EffectHandle } from './shared';
+import { effectComponent, useElementalEffect, type EffectHandle } from './shared.js';
 
 export type { GravityEffect, GravityOptions };
 

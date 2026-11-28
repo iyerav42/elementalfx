@@ -1,5 +1,5 @@
 import { createFluid, type Fluid as FluidEffect, type FluidOptions } from '@elementalfx/fluid';
-import { effectComponent, useElementalEffect, type EffectHandle } from './shared';
+import { effectComponent, useElementalEffect, type EffectHandle } from './shared.js';
 
 export type { FluidEffect, FluidOptions };
 

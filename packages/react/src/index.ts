@@ -13,4 +13,4 @@ export {
   type EffectHandle,
   type EffectProps,
   type PageProps,
-} from './shared';
+} from './shared.js';

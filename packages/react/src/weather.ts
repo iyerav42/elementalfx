@@ -1,5 +1,5 @@
 import { createWeather, type Weather as WeatherEffect, type WeatherOptions } from '@elementalfx/weather';
-import { effectComponent, useElementalEffect, type EffectHandle } from './shared';
+import { effectComponent, useElementalEffect, type EffectHandle } from './shared.js';
 
 export type { WeatherEffect, WeatherOptions };
 

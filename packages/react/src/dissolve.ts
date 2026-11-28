@@ -1,6 +1,6 @@
 import { assemble, dissolve, type DissolveOptions } from '@elementalfx/dissolve';
 import { createElement, useCallback, useRef, type AllHTMLAttributes, type ReactElement, type ReactNode, type RefObject } from 'react';
-import { useIsomorphicLayoutEffect } from './shared';
+import { useIsomorphicLayoutEffect } from './shared.js';
 
 export type { DissolveOptions };
 

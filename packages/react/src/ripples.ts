@@ -1,5 +1,5 @@
 import { createRipples, type Ripples as RipplesEffect, type RipplesOptions } from '@elementalfx/ripples';
-import { effectComponent, useElementalEffect, type EffectHandle } from './shared';
+import { effectComponent, useElementalEffect, type EffectHandle } from './shared.js';
 
 export type { RipplesEffect, RipplesOptions };
 
