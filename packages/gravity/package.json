@@ -1,6 +1,6 @@
 {
   "name": "@elementalfx/gravity",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Gravity mode for any web page: elements fall, collide, tumble and can be thrown around, then spring back into place. No third-party dependencies.",
   "license": "MIT",
   "type": "module",

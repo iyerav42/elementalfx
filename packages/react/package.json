@@ -1,6 +1,6 @@
 {
   "name": "@elementalfx/react",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "React components and hooks for every elementalfx effect: <Ripples>, <Weather>, <Fluid>, <Gravity> and <Dissolve>.",
   "license": "MIT",
   "type": "module",

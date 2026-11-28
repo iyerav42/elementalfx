@@ -1,6 +1,6 @@
 {
   "name": "@elementalfx/ripples",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "WebGL water ripples for images, video and CSS backgrounds. A modern replacement for jquery.ripples, with no jQuery or other third-party dependencies.",
   "license": "MIT",
   "type": "module",

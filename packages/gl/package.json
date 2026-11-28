@@ -1,6 +1,6 @@
 {
   "name": "@elementalfx/gl",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Small WebGL2 toolkit used by elementalfx effects: programs, ping-pong render targets with an 8-bit fallback, texture helpers.",
   "license": "MIT",
   "type": "module",

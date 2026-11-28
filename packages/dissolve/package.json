@@ -1,6 +1,6 @@
 {
   "name": "@elementalfx/dissolve",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Make any element crumble into dust, burn away or melt, and bring it back the same way. Works on text, images and video with no snapshot of the page needed. No third-party dependencies.",
   "license": "MIT",
   "type": "module",
