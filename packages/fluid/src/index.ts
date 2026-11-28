@@ -1,4 +1,4 @@
-export { createFluid, type Fluid } from './fluid';
+export { createFluid, type Fluid } from './fluid.js';
 export {
   presets,
   resolveOptions,
@@ -8,4 +8,4 @@ export {
   type FluidMode,
   type FluidQuality,
   type ResolvedFluidOptions,
-} from './options';
+} from './options.js';

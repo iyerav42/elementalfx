@@ -1,6 +1,6 @@
 import { defineEffectElement, type EffectElement } from '@elementalfx/core';
-import { createFluid, type Fluid } from './fluid';
-import type { FluidOptions } from './options';
+import { createFluid, type Fluid } from './fluid.js';
+import type { FluidOptions } from './options.js';
 
 /** `<fx-fluid>`: a fluid background behind its content, or a page-wide cursor trail with `page`. */
 export type FluidElement = EffectElement<Fluid>;

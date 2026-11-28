@@ -12,8 +12,8 @@ import {
   type Program,
   type TargetFormat,
 } from '@elementalfx/gl';
-import { ADVECT, CURL, DISPLAY, DIVERGENCE, GRADIENT_SUBTRACT, PRESSURE, SCALE, SPLAT, VORTICITY } from './shaders';
-import { resolveOptions, tiers, type FluidMode, type FluidOptions, type QualityTier, type ResolvedFluidOptions } from './options';
+import { ADVECT, CURL, DISPLAY, DIVERGENCE, GRADIENT_SUBTRACT, PRESSURE, SCALE, SPLAT, VORTICITY } from './shaders.js';
+import { resolveOptions, tiers, type FluidMode, type FluidOptions, type QualityTier, type ResolvedFluidOptions } from './options.js';
 
 /** A running fluid simulation. */
 export interface Fluid {
