@@ -1,5 +1,5 @@
-import { isBrowser, prefersReducedMotion, watchReducedMotion } from './env';
-import { onFrame, type FrameCallback } from './ticker';
+import { isBrowser, prefersReducedMotion, watchReducedMotion } from './env.js';
+import { onFrame, type FrameCallback } from './ticker.js';
 
 export interface RuntimeOptions {
   /** Element whose visibility decides whether frames run. */

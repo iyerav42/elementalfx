@@ -1,4 +1,4 @@
-import { isBrowser } from './env';
+import { isBrowser } from './env.js';
 
 /** How an HTML attribute string is turned into an option value. */
 export type AttributeType = 'number' | 'boolean' | 'string' | 'list' | 'json';

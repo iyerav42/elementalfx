@@ -1,6 +1,6 @@
-export { isBrowser, prefersReducedMotion, watchReducedMotion, pixelRatio, resolveElement } from './env';
-export { onFrame, activeFrameCallbacks, type FrameCallback } from './ticker';
-export { EffectRuntime, type RuntimeOptions } from './runtime';
+export { isBrowser, prefersReducedMotion, watchReducedMotion, pixelRatio, resolveElement } from './env.js';
+export { onFrame, activeFrameCallbacks, type FrameCallback } from './ticker.js';
+export { EffectRuntime, type RuntimeOptions } from './runtime.js';
 export {
   defineEffectElement,
   parseAttribute,
@@ -11,6 +11,6 @@ export {
   type EffectElementSpec,
   type EffectElement,
   type ElementControllable,
-} from './element';
-export { noise3, createRandom, clamp, randomBetween } from './noise';
-export { WindField, defaultWind, type WindOptions, type WindSample } from './wind';
+} from './element.js';
+export { noise3, createRandom, clamp, randomBetween } from './noise.js';
+export { WindField, defaultWind, type WindOptions, type WindSample } from './wind.js';

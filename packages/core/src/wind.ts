@@ -1,4 +1,4 @@
-import { clamp, noise3 } from './noise';
+import { clamp, noise3 } from './noise.js';
 
 export interface WindOptions {
   /**
